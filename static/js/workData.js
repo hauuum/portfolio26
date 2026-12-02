@@ -284,7 +284,7 @@ const projects = [
             'chart 라이브러리를 활용하여 통계 데이터 화면을 가독성 있게 구현',
             '웹접근성을 고려하여 그래프에 탭포커스, 툴팁 이벤트 등을 추가', 
             'claude skills를 활용하여 UI 가이드 및 코드 작성 규칙 등을 통일화 하여 개발자들과 소통 및 협업'],
-        skills: ['html','scss','js','github','figma','claude'],
+        skills: ['html','sass','js','github','figma','claude'],
         achievement: ['#웹접근성','#반응형', '#공공기관','#Claude', '#어드민','#ChartJs', '#Ibsheet'],
         teamNum: '퍼블리셔 2명, 백엔드 17명',
         contribution: '기여도 50%',
@@ -300,7 +300,7 @@ const projects = [
         desc: [
             '유형별/단계별 신청폼 화면이 많아 반복적인 작업을 줄이기 위해 컴포넌트화 하여 유지보수 효율 개선',
             '웹접근성을 고려하여 키보드 이벤트, 이미지 대체 텍스트 등을 추가'],
-        skills: ['html','scss','js','github','figma'],
+        skills: ['html','sass','js','github','figma'],
         achievement: ['#웹접근성','#반응형', '#공공기관', '#어드민','#KRDS(디지털정부 디자인시스템)'],
         teamNum: '퍼블리셔 2명, 백엔드 5명',
         contribution: '기여도 50%',
