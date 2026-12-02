@@ -288,7 +288,7 @@ const projects = [
         achievement: ['#웹접근성','#반응형', '#공공기관','#Claude', '#어드민','#ChartJs', '#Ibsheet'],
         teamNum: '퍼블리셔 2명, 백엔드 17명',
         contribution: '기여도 50%',
-        imgs: ['/static/images/work/koica-global/koica-global01.png', '/static/images/work/koica-global/koica-global02.png', '/static/images/work/koica-global/koica-global03.png', '/static/images/work/koica-global/koica-global04.png', '/static/images/work/koica-global/koica-global05.png', '/static/images/work/koica-global/koica-global06.png'],
+        imgs: ['/portfolio26/static/images/work/koica-global/koica-global01.png', '/portfolio26/static/images/work/koica-global/koica-global02.png', '/portfolio26/static/images/work/koica-global/koica-global03.png', '/portfolio26/static/images/work/koica-global/koica-global04.png', '/portfolio26/static/images/work/koica-global/koica-global05.png', '/portfolio26/static/images/work/koica-global/koica-global06.png'],
     },
     {
         id: 'koicaOda',
@@ -304,6 +304,6 @@ const projects = [
         achievement: ['#웹접근성','#반응형', '#공공기관', '#어드민','#KRDS(디지털정부 디자인시스템)'],
         teamNum: '퍼블리셔 2명, 백엔드 5명',
         contribution: '기여도 50%',
-        imgs: ['/static/images/work/koica-oda/koica-oda01.png', '/static/images/work/koica-oda/koica-oda02.png', '/static/images/work/koica-oda/koica-oda03.png'],
+        imgs: ['/portfolio26/static/images/work/koica-oda/koica-oda01.png', '/portfolio26/static/images/work/koica-oda/koica-oda02.png', '/portfolio26/static/images/work/koica-oda/koica-oda03.png'],
     },
 ];
