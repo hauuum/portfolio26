@@ -169,15 +169,15 @@ function closeModal() {
     document.body.style.overflow = '';
     document.documentElement.style.scrollBehavior = 'auto';
     
-    // 스크롤 복현
+    // 스크롤 복원
     window.scrollTo(0, scrollRestore);
 
-    // smooth scroll 다시 활성화
+    // smooth scroll 다시 활성화 
     requestAnimationFrame(() => {
         document.documentElement.style.scrollBehavior = 'smooth';
     });
 
-    // 포커스 복현
+    // 포커스 복원
     if (focusedElement) {
         focusedElement.focus();
         focusedElement = null;
